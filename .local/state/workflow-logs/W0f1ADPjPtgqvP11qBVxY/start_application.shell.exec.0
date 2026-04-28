@@ -1,0 +1,9 @@
+[1G[0K⠙[1G[0K
+> rest-express@1.0.0 dev
+> NODE_ENV=development tsx server/index.ts
+
+[1G[0K⠙[1G[0K2:52:45 PM [express] serving on port 5000
+2:53:28 PM [express] GET /api/requests 200 in 2ms :: [{"userId":1,"type":"leave","status":"submitted","description":"Congé annuel","reason":null,"id":1,"createdAt":"2026-04-27T14:52:44.701Z"},{"userId":1,"type":"document","status":"validated_manager","description":"Attestation de travail","reason":null,"id":2,"createdAt":"2026-04-27T14:52:44.701Z"}]
+2:54:39 PM [express] GET /api/recruitment-requests 304 in 1ms :: []
+3:01:34 PM [express] GET /api/requests 304 in 1ms :: [{"userId":1,"type":"leave","status":"submitted","description":"Congé annuel","reason":null,"id":1,"createdAt":"2026-04-27T14:52:44.701Z"},{"userId":1,"type":"document","status":"validated_manager","description":"Attestation de travail","reason":null,"id":2,"createdAt":"2026-04-27T14:52:44.701Z"}]
+3:01:36 PM [express] GET /api/recruitment-requests 304 in 0ms :: []

@@ -1,0 +1,122 @@
+[1G[0K⠙[1G[0K
+> rest-express@1.0.0 dev
+> NODE_ENV=development tsx server/index.ts
+
+[1G[0K⠙[1G[0K8:51:58 PM [express] serving on port 5000
+8:54:56 PM [express] GET /api/requests 200 in 2ms :: [{"userId":1,"type":"leave","status":"submitted","description":"Congé annuel","reason":null,"id":1,"createdAt":"2026-04-26T20:51:57.246Z"},{"userId":1,"type":"document","status":"validated_manager","description":"Attestation de travail","reason":null,"id":2,"createdAt":"2026-04-26T20:51:57.246Z"}]
+8:54:57 PM [express] GET /api/notifications 200 in 1ms :: [{"userId":1,"message":"Votre demande de congé annuel a été soumise avec succès — en attente de validation.","isRead":false,"id":1,"createdAt":"2026-04-26T20:51:57.246Z"},{"userId":1,"message":"Votre demande de document (Attestation de travail) a été soumise avec succès.","isRead":false,"id":2,"createdAt":"2026-04-26T20:51:57.246Z"},{"userId":1,"message":"Votre demande de congé a été validée par votre responsable.","isRead":false,"id":3,"createdAt":"2026-04-26T20:51:57.246Z"},{"userId":1,"message":"Votre demande de document a été acceptée par les RH — document disponible.","isRead":true,"id":4,"createdAt":"2026-04-26T20:51:57.246Z"},{"userId":1,"message":"Votre mission 'Audit Site Skikda' est marquée comme terminée.","isRead":true,"id":5,"createdAt":"2026-04-26T20:51:57.246Z"},{"userId":2,"message":"Nouvelle demande de congé soumise par Ahmed Benali — en attente de votre validation.","isRead":false,"id":6,"createdAt":"2026-04-26T20:51:57.246Z"},{"userId":2,"message":"Nouvelle demande d'attestation de travail soumise par Ahmed Benali — en attente de votre validation.","isRead":false,"id":7,"createdAt":"2026-04-26T20:51:57.246Z"},{"userId":3,"message":"Une demande de congé validée par le responsable est en attente de votre approbation RH.","isRead":false,"id":8,"createdAt":"2026-04-26T20:51:57.246Z"},{"userId":3,"message":"Nouvelle demande de recrutement reçue pour le département IT.","isRead":false,"id":9,"createdAt":"2026-04-26T20:51:57.246Z"},{"userId":3,"message":"Le dossier de Ahmed Benali a été mis à jour.","isRead":true,"id":10,"createdAt":"2026-04-26T20:51:57.246Z"},{"userId":4,"message":"Un nouvel employé a été ajouté au système suite à une demande de recrutement approuvée.","isRead":false,"id":11,"createdAt":"2026-04-26T20:51:57.246Z"}]
+8:55:29 PM [express] GET /api/notifications 200 in 1ms :: [{"userId":1,"message":"Votre demande de congé annuel a été soumise avec succès — en attente de validation.","isRead":false,"id":1,"createdAt":"2026-04-26T20:51:57.246Z"},{"userId":1,"message":"Votre demande de document (Attestation de travail) a été soumise avec succès.","isRead":false,"id":2,"createdAt":"2026-04-26T20:51:57.246Z"},{"userId":1,"message":"Votre demande de congé a été validée par votre responsable.","isRead":false,"id":3,"createdAt":"2026-04-26T20:51:57.246Z"},{"userId":1,"message":"Votre demande de document a été acceptée par les RH — document disponible.","isRead":true,"id":4,"createdAt":"2026-04-26T20:51:57.246Z"},{"userId":1,"message":"Votre mission 'Audit Site Skikda' est marquée comme terminée.","isRead":true,"id":5,"createdAt":"2026-04-26T20:51:57.246Z"},{"userId":2,"message":"Nouvelle demande de congé soumise par Ahmed Benali — en attente de votre validation.","isRead":false,"id":6,"createdAt":"2026-04-26T20:51:57.246Z"},{"userId":2,"message":"Nouvelle demande d'attestation de travail soumise par Ahmed Benali — en attente de votre validation.","isRead":false,"id":7,"createdAt":"2026-04-26T20:51:57.246Z"},{"userId":3,"message":"Une demande de congé validée par le responsable est en attente de votre approbation RH.","isRead":false,"id":8,"createdAt":"2026-04-26T20:51:57.246Z"},{"userId":3,"message":"Nouvelle demande de recrutement reçue pour le département IT.","isRead":false,"id":9,"createdAt":"2026-04-26T20:51:57.246Z"},{"userId":3,"message":"Le dossier de Ahmed Benali a été mis à jour.","isRead":true,"id":10,"createdAt":"2026-04-26T20:51:57.246Z"},{"userId":4,"message":"Un nouvel employé a été ajouté au système suite à une demande de recrutement approuvée.","isRead":false,"id":11,"createdAt":"2026-04-26T20:51:57.246Z"}]
+8:55:29 PM [express] GET /api/requests 200 in 1ms :: [{"userId":1,"type":"leave","status":"submitted","description":"Congé annuel","reason":null,"id":1,"createdAt":"2026-04-26T20:51:57.246Z"},{"userId":1,"type":"document","status":"validated_manager","description":"Attestation de travail","reason":null,"id":2,"createdAt":"2026-04-26T20:51:57.246Z"}]
+8:55:34 PM [express] DELETE /api/notifications/10 200 in 1ms :: {"success":true}
+8:55:34 PM [express] GET /api/notifications 200 in 0ms :: [{"userId":1,"message":"Votre demande de congé annuel a été soumise avec succès — en attente de validation.","isRead":false,"id":1,"createdAt":"2026-04-26T20:51:57.246Z"},{"userId":1,"message":"Votre demande de document (Attestation de travail) a été soumise avec succès.","isRead":false,"id":2,"createdAt":"2026-04-26T20:51:57.246Z"},{"userId":1,"message":"Votre demande de congé a été validée par votre responsable.","isRead":false,"id":3,"createdAt":"2026-04-26T20:51:57.246Z"},{"userId":1,"message":"Votre demande de document a été acceptée par les RH — document disponible.","isRead":true,"id":4,"createdAt":"2026-04-26T20:51:57.246Z"},{"userId":1,"message":"Votre mission 'Audit Site Skikda' est marquée comme terminée.","isRead":true,"id":5,"createdAt":"2026-04-26T20:51:57.246Z"},{"userId":2,"message":"Nouvelle demande de congé soumise par Ahmed Benali — en attente de votre validation.","isRead":false,"id":6,"createdAt":"2026-04-26T20:51:57.246Z"},{"userId":2,"message":"Nouvelle demande d'attestation de travail soumise par Ahmed Benali — en attente de votre validation.","isRead":false,"id":7,"createdAt":"2026-04-26T20:51:57.246Z"},{"userId":3,"message":"Une demande de congé validée par le responsable est en attente de votre approbation RH.","isRead":false,"id":8,"createdAt":"2026-04-26T20:51:57.246Z"},{"userId":3,"message":"Nouvelle demande de recrutement reçue pour le département IT.","isRead":false,"id":9,"createdAt":"2026-04-26T20:51:57.246Z"},{"userId":4,"message":"Un nouvel employé a été ajouté au système suite à une demande de recrutement approuvée.","isRead":false,"id":11,"createdAt":"2026-04-26T20:51:57.246Z"}]
+8:55:36 PM [express] DELETE /api/notifications/9 200 in 0ms :: {"success":true}
+8:55:36 PM [express] GET /api/notifications 200 in 0ms :: [{"userId":1,"message":"Votre demande de congé annuel a été soumise avec succès — en attente de validation.","isRead":false,"id":1,"createdAt":"2026-04-26T20:51:57.246Z"},{"userId":1,"message":"Votre demande de document (Attestation de travail) a été soumise avec succès.","isRead":false,"id":2,"createdAt":"2026-04-26T20:51:57.246Z"},{"userId":1,"message":"Votre demande de congé a été validée par votre responsable.","isRead":false,"id":3,"createdAt":"2026-04-26T20:51:57.246Z"},{"userId":1,"message":"Votre demande de document a été acceptée par les RH — document disponible.","isRead":true,"id":4,"createdAt":"2026-04-26T20:51:57.246Z"},{"userId":1,"message":"Votre mission 'Audit Site Skikda' est marquée comme terminée.","isRead":true,"id":5,"createdAt":"2026-04-26T20:51:57.246Z"},{"userId":2,"message":"Nouvelle demande de congé soumise par Ahmed Benali — en attente de votre validation.","isRead":false,"id":6,"createdAt":"2026-04-26T20:51:57.246Z"},{"userId":2,"message":"Nouvelle demande d'attestation de travail soumise par Ahmed Benali — en attente de votre validation.","isRead":false,"id":7,"createdAt":"2026-04-26T20:51:57.246Z"},{"userId":3,"message":"Une demande de congé validée par le responsable est en attente de votre approbation RH.","isRead":false,"id":8,"createdAt":"2026-04-26T20:51:57.246Z"},{"userId":4,"message":"Un nouvel employé a été ajouté au système suite à une demande de recrutement approuvée.","isRead":false,"id":11,"createdAt":"2026-04-26T20:51:57.246Z"}]
+8:55:39 PM [express] DELETE /api/notifications/8 200 in 0ms :: {"success":true}
+8:55:39 PM [express] GET /api/notifications 200 in 0ms :: [{"userId":1,"message":"Votre demande de congé annuel a été soumise avec succès — en attente de validation.","isRead":false,"id":1,"createdAt":"2026-04-26T20:51:57.246Z"},{"userId":1,"message":"Votre demande de document (Attestation de travail) a été soumise avec succès.","isRead":false,"id":2,"createdAt":"2026-04-26T20:51:57.246Z"},{"userId":1,"message":"Votre demande de congé a été validée par votre responsable.","isRead":false,"id":3,"createdAt":"2026-04-26T20:51:57.246Z"},{"userId":1,"message":"Votre demande de document a été acceptée par les RH — document disponible.","isRead":true,"id":4,"createdAt":"2026-04-26T20:51:57.246Z"},{"userId":1,"message":"Votre mission 'Audit Site Skikda' est marquée comme terminée.","isRead":true,"id":5,"createdAt":"2026-04-26T20:51:57.246Z"},{"userId":2,"message":"Nouvelle demande de congé soumise par Ahmed Benali — en attente de votre validation.","isRead":false,"id":6,"createdAt":"2026-04-26T20:51:57.246Z"},{"userId":2,"message":"Nouvelle demande d'attestation de travail soumise par Ahmed Benali — en attente de votre validation.","isRead":false,"id":7,"createdAt":"2026-04-26T20:51:57.246Z"},{"userId":4,"message":"Un nouvel employé a été ajouté au système suite à une demande de recrutement approuvée.","isRead":false,"id":11,"createdAt":"2026-04-26T20:51:57.246Z"}]
+8:55:48 PM [express] GET /api/users 304 in 1ms :: [{"username":"agent1","password":"pwd","role":"agent","fullName":"Ahmed Benali","firstName":"Ahmed","lastName":"Benali","matricule":"AG001","email":"ahmed.benali@sonatrach.dz","hireDate":"2020-01-15","familialStatus":"married","bloodType":"O+","department":"IT","id":1},{"username":"manager1","password":"pwd","role":"manager","fullName":"Karim Responsable","department":"IT","id":2},{"username":"hr1","password":"pwd","role":"hr","fullName":"Nadia RH","department":"HR","id":3},{"username":"admin1","password":"pwd","role":"admin","fullName":"Admin System","department":"Administration","id":4}]
+8:55:48 PM [express] GET /api/missions 200 in 0ms :: [{"id":1,"userId":1,"title":"Visite site Hassi Messaoud","description":"Inspection des installations de forage.","status":"active","reportText":null,"createdAt":"2026-04-26T20:51:57.246Z"},{"id":2,"userId":1,"title":"Réunion avec Partenaires Internationaux","description":"Négociation des nouveaux contrats pour Q2 2026.","status":"active","reportText":null,"createdAt":"2026-04-26T20:51:57.246Z"},{"id":3,"userId":1,"title":"Audit Site Skikda","description":"Vérification de conformité des équipements de sécurité.","status":"completed","reportText":"Audit complété avec succès. Tous les équipements conformes aux normes internationales. Rapport détaillé en annexe.","createdAt":"2026-03-27T20:51:57.246Z"},{"id":4,"userId":1,"title":"Formation Équipe Maintenance","description":"Formation sur les nouveaux protocoles de maintenance.","status":"completed","reportText":"Formation dispensée à 15 participants. Tous les objectifs atteints.","createdAt":"2026-02-25T20:51:57.246Z"},{"id":5,"userId":1,"title":"Visite Client Alger","description":"Présentation des services et signature de contrat.","status":"completed","reportText":"Contrat signé avec succès. Client satisfait des propositions.","createdAt":"2026-01-26T20:51:57.246Z"}]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m9:04:38 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/leaves.tsx, /src/pages/profile.tsx, /src/pages/missions.tsx, /src/pages/dashboard.tsx, /src/pages/recruitment.tsx, /src/pages/admin-requests.tsx, /src/pages/faq.tsx, /src/pages/users.tsx, /src/pages/requests.tsx, /src/components/layout/header.tsx, /src/index.css[22m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m9:04:45 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/dashboard.tsx, /src/index.css[22m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m9:04:53 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/dashboard.tsx, /src/index.css[22m [33m(x2)[39m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m9:04:57 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/dashboard.tsx, /src/index.css[22m [33m(x3)[39m
+9:06:38 PM [express] GET /api/requests 304 in 1ms :: [{"userId":1,"type":"leave","status":"submitted","description":"Congé annuel","reason":null,"id":1,"createdAt":"2026-04-26T20:51:57.246Z"},{"userId":1,"type":"document","status":"validated_manager","description":"Attestation de travail","reason":null,"id":2,"createdAt":"2026-04-26T20:51:57.246Z"}]
+9:10:17 PM [express] GET /api/requests 304 in 0ms :: [{"userId":1,"type":"leave","status":"submitted","description":"Congé annuel","reason":null,"id":1,"createdAt":"2026-04-26T20:51:57.246Z"},{"userId":1,"type":"document","status":"validated_manager","description":"Attestation de travail","reason":null,"id":2,"createdAt":"2026-04-26T20:51:57.246Z"}]
+9:13:40 PM [express] GET /api/requests 304 in 1ms :: [{"userId":1,"type":"leave","status":"submitted","description":"Congé annuel","reason":null,"id":1,"createdAt":"2026-04-26T20:51:57.246Z"},{"userId":1,"type":"document","status":"validated_manager","description":"Attestation de travail","reason":null,"id":2,"createdAt":"2026-04-26T20:51:57.246Z"}]
+9:13:46 PM [express] GET /api/requests 304 in 1ms :: [{"userId":1,"type":"leave","status":"submitted","description":"Congé annuel","reason":null,"id":1,"createdAt":"2026-04-26T20:51:57.246Z"},{"userId":1,"type":"document","status":"validated_manager","description":"Attestation de travail","reason":null,"id":2,"createdAt":"2026-04-26T20:51:57.246Z"}]
+9:15:59 PM [express] GET /api/requests 304 in 0ms :: [{"userId":1,"type":"leave","status":"submitted","description":"Congé annuel","reason":null,"id":1,"createdAt":"2026-04-26T20:51:57.246Z"},{"userId":1,"type":"document","status":"validated_manager","description":"Attestation de travail","reason":null,"id":2,"createdAt":"2026-04-26T20:51:57.246Z"}]
+9:20:58 PM [express] GET /api/requests 304 in 1ms :: [{"userId":1,"type":"leave","status":"submitted","description":"Congé annuel","reason":null,"id":1,"createdAt":"2026-04-26T20:51:57.246Z"},{"userId":1,"type":"document","status":"validated_manager","description":"Attestation de travail","reason":null,"id":2,"createdAt":"2026-04-26T20:51:57.246Z"}]
+9:21:03 PM [express] GET /api/requests 304 in 0ms :: [{"userId":1,"type":"leave","status":"submitted","description":"Congé annuel","reason":null,"id":1,"createdAt":"2026-04-26T20:51:57.246Z"},{"userId":1,"type":"document","status":"validated_manager","description":"Attestation de travail","reason":null,"id":2,"createdAt":"2026-04-26T20:51:57.246Z"}]
+10:02:40 PM [express] POST /api/requests 201 in 2ms :: {"userId":0,"type":"document","documentType":"attestation_travail","status":"submitted","description":"Attestation de travail","id":3,"createdAt":"2026-04-26T22:02:40.312Z"}
+10:02:40 PM [express] GET /api/requests 200 in 1ms :: [{"userId":1,"type":"leave","status":"submitted","description":"Congé annuel","reason":null,"id":1,"createdAt":"2026-04-26T20:51:57.246Z"},{"userId":1,"type":"document","status":"validated_manager","description":"Attestation de travail","reason":null,"id":2,"createdAt":"2026-04-26T20:51:57.246Z"},{"userId":0,"type":"document","documentType":"attestation_travail","status":"submitted","description":"Attestation de travail","id":3,"createdAt":"2026-04-26T22:02:40.312Z"}]
